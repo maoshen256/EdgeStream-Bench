@@ -1,0 +1,9 @@
+{
+  "channels": 4,
+  "deadline_ns": 200000000,
+  "period_ns": 1000000000,
+  "run_id": "0000000000000001",
+  "schema_version": 1,
+  "slots": 10,
+  "stagger": true
+}

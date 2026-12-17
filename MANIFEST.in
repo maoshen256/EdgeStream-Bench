@@ -1,0 +1,4 @@
+include README.zh-CN.md CHANGELOG.md CONTRIBUTING.md SECURITY.md THIRD_PARTY.md
+include docs/metrics.md docs/quickstart.md docs/comparison.md docs/roadmap.md docs/reproduce.md docs/release-0.1.0.md
+include examples/skew/plan.json examples/skew/events.jsonl
+include tests/__init__.py tests/reproduce.py tests/test_audit.py tests/test_cli.py tests/test_contract.py tests/test_release.py tests/verify_install.py

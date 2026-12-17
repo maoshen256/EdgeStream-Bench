@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edgestream-bench"
+version = "0.1.0"
+description = "Reconcile per-stream deadlines against an independent sampling plan"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY.md"]
+requires-python = ">=3.10"
+dependencies = []
+classifiers = ["Private :: Do Not Upload"]
+
+[project.scripts]
+edgestream-bench = "edgestream_bench.cli:main"
+
+[tool.setuptools]
+packages = ["edgestream_bench"]
